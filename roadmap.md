@@ -1,0 +1,25 @@
+# Roadmap
+- [x] Comenzi FS22 și FS26: surse oficiale, pagini cu căutare/favorite/import/export și acces din „Cum se joacă”.
+- [x] Verificare comenzi pe platforme, salvare separată pe joc și afișare telefon/desktop.
+- [x] Acces la Comenzi FS25 din „Cum se joacă” pe telefon și verificare navigare, căutare și platforme.
+- [x] Afișare ModHub în aplicație: moduri populare, căutare, fotografii și favorite separate pe joc; verificare FS22/FS25 și limitarea FS26.
+- [x] Redesign premium global: temă, carduri, navigare telefon/desktop și animații
+- [x] Dashboard administrator: statistici animate, grafice cu date reale, export și liste moderne
+- [x] Verificare finală catalog, export JSON/CSV și build; datele și autentificarea neschimbate
+- [x] Setări jos: dimensiunea textului și a butoanele, salvată pe dispozitiv
+- [x] Profil iPhone descărcabil pentru «VPN și gestionare dispozitive», cu buton în Setări și acces din Profil
+- [x] Corectare afișare Setări la dimensiunea Foarte mare
+- [x] Verificare telefon/desktop, descărcare profil și dimensiuni mărite
+- [x] Setări premium: pagină principală și pagini separate pentru cont, personalizare, notificări, fermă, ajutor și administrare
+- [x] Preferințe reale salvate: temă, culoare, text/butoane, animații, sunete și notificări
+- [x] Pagină Descarcă: recomandare după dispozitiv, iOS Safari/profil real, Android și PC fără fișiere false
+- [x] Verificare navigare, preferințe, descărcări și funcții existente pe telefon/desktop
+- [x] Afișare iPhone: elimină spațiul negru excesiv de deasupra videoclipului principal
+- [x] Afișare iPhone: separă titlul și descrierea de imaginea videoclipului
+- [x] Afișare iPhone: păstrează categoriile vizibile deasupra barei de navigare de jos
+- [x] Catalog FS22 cu adăugare de utilaje din interfață și selectare automată a versiunii FS22
+- [x] Populează separat catalogul FS22 cu utilajele și DLC-urile oficiale, cu date și ghiduri proprii
+- [x] Verifică navigarea FS22, filtrele, adăugarea administrativă și absența amestecului cu FS25/FS26
+- [x] Categorii FS22 populate; prețurile fără sursă oficială rămân necompletate, nu inventate
+- [x] Reparat cele 31 de intrări FS22 fără fotografie și denumirile cu prefix de fișier
+- [x] Verificat într-un cont autentificat corectarea datelor și afișarea pozelor în catalog și ghiduri
